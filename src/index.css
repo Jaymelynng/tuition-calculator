@@ -1,0 +1,36 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* CSS Variables - updated by gym selection */
+:root {
+  --bg-primary: #3e266b;
+  --bg-secondary: #2a1a4a;
+  --accent-primary: #3eb29f;
+  --accent-secondary: #3e266b;
+  --text-on-dark: #ffffff;
+  --text-on-light: #1a1a1a;
+  --card-bg: #ffffff;
+  --card-shadow: 0 4px 20px rgba(0,0,0,0.25), 0 2px 8px rgba(0,0,0,0.15);
+  --card-shadow-hover: 0 8px 30px rgba(0,0,0,0.3), 0 4px 12px rgba(0,0,0,0.2);
+}
+
+
+
+
+
+
+
